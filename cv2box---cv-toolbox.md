@@ -2,10 +2,12 @@ Welcome to the cv2box wiki!
 
 A gather of tools or funcs frequently using in my work.
 
-### install
+## install
 
 `pip install cv2box`
 
+
+## functions
 
 Now including these functions:
 
