@@ -1,7 +1,5 @@
 Welcome to the cv2box wiki!
 
-## cv2box - cv toolbox
-
 A gather of tools or funcs frequently using in my work.
 
 ### install
