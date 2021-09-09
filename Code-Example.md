@@ -1,7 +1,28 @@
 ## Img
 
-```
+``` py
+from cv2box import ImgTools
 
+if __name__ == '__main__':
+    # init
+    img_p = ''
+    root_p = '/workspace/data/waifu_anime/idx33_out_2'
+    save_p = '/workspace/data/waifu_anime/idx33_out_2_512'
+    it = ImgTools(root_p, save_p)
+    
+    # show image using opencv
+    it.cv_show(img_p)
+
+    # make img alpha channel all white
+    it.alpha_channel_white()
+
+    # remove alpha channel
+    it.convert_2_3channel()
+
+    # resize all imgs in one folder
+    it.resize_folder_img(aim_size=(512, 512), channel=3)
+    # generate pure color img , blue 255,0,0
+    it.gen_pure_color_img(aim_size=(512, 512), color_=(0, 0, 255), save_path='')
 ```
 
 ## Folder
