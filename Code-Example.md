@@ -6,13 +6,7 @@
 
 ## Folder
 
-```
-
-```
-
-## Video
-
-``` python
+``` py
 from cv2box import FolderTools
 
 if __name__ == '__main__':
@@ -30,4 +24,10 @@ if __name__ == '__main__':
 
     # clean root_p from save_p
     ft.clean_one_folder_from_another()
+```
+
+## Video
+
+``` python
+
 ```
