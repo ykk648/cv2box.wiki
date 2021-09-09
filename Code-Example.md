@@ -6,8 +6,8 @@ from cv2box import ImgTools
 if __name__ == '__main__':
     # init
     img_p = ''
-    root_p = '/workspace/data/waifu_anime/idx33_out_2'
-    save_p = '/workspace/data/waifu_anime/idx33_out_2_512'
+    root_p = ''
+    save_p = ''
     it = ImgTools(root_p, save_p)
     
     # show image using opencv
