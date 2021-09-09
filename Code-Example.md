@@ -73,7 +73,7 @@ if __name__ == '__main__':
     vt.video_2_frame(interval=10, out_path='')
 
     # concat different videos in time series
-    vt.concat_multi_video('/workspace/85_cluster/home/user/Projects/decrease_training_length-master/output_temp')
+    vt.concat_multi_video('video path whith many videos')
 
     # change video codec to h264 for showing in browser like confluence
     vt.video_2_h264(inplace=True)
