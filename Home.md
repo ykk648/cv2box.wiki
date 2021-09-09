@@ -1,14 +1,13 @@
 Welcome to the cv2box wiki!
 
-# install
-
-`pip install cv2box`
-
-# introduction
-
 ## cv2box - cv toolbox
 
 A gather of tools or funcs frequently using in my work.
+
+### install
+
+`pip install cv2box`
+
 
 Now including these functions:
 
@@ -43,20 +42,20 @@ Now including these functions:
 
 ## Version
 
-### 0.0.4
+**0.0.4**
 
 - more video process tools rewrite by ffmpeg
 - add ffhq face align
 
-### 0.0.3
+**0.0.3**
 
 - add video crop & reverse using ffmpeg
 
-### 0.0.2
+**0.0.2**
 
 - add batch uncompress shell script
 - add basic plot func
 
-### 0.0.1
+**0.0.1**
 
 - init img/video/folder processing tools
