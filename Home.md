@@ -6,7 +6,7 @@ A gather of tools or funcs frequently using in my work.
 
 `pip install cv2box`
 
-[my conda env](https://pan.baidu.com/s/1OfJvppBq62cw0511Kz2Bzw) pwd: bjjw (cuda11.4 ubuntu20.04)
+[my conda env & pretrain for AI power](https://pan.baidu.com/s/1OfJvppBq62cw0511Kz2Bzw) pwd: bjjw (cuda11.4 ubuntu20.04)
 
 now support [mmclassification](https://github.com/open-mmlab/mmclassification) [DFDNet](https://github.com/ykk648/DFDNet) etc.
 
