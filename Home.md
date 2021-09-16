@@ -17,7 +17,9 @@ Now including these functions:
 
 ### AI power
 
-- FFHQ align face
+- FFHQ/mtcnn align face
+- arcface/curricularface infer
+- DeepLearning dataset preprocess scripts
 
 ### code templates
 
